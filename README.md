@@ -14,7 +14,7 @@ I'm a Research Engineer at the [NYU Neuroinformatics Lab](https://www.neuroinfor
 
 ## 📄 Publications
 
-- **Geometry-Aware Self-Supervised Electrophysiology Representation Learning**<br>
+- **LFPformer: Geometry-Aware Self-Supervised Electrophysiology Representation Learning**<br>
   *NeurIPS 2026, Main Track* · co-first author · [OpenReview](https://openreview.net/forum?id=hEiyAXz4A8)
 - **LFP2Gene: Recovering Local Molecular Composition from Local Field Potentials**<br>
   *NeurIPS 2026, BrainBodyFM Workshop* · co-first author · [OpenReview](https://openreview.net/forum?id=E38X7k7oVm)
